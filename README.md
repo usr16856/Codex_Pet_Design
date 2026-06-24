@@ -9,6 +9,7 @@ Source-controlled design home for Codex pet characters.
 - Character bible: [character/neon-veyra.md](character/neon-veyra.md)
 - Version log: [character/versions.md](character/versions.md)
 - Production workflow: [workflow/pet-production.md](workflow/pet-production.md)
+- Change report workflow: [workflow/change-report.md](workflow/change-report.md)
 - New pet prompt template: [prompts/neon-veyra-new-pet-template.md](prompts/neon-veyra-new-pet-template.md)
 - Current accepted run: [runs/v1.0.0](runs/v1.0.0)
 - Installable package draft: [packaged/neon-veyra](packaged/neon-veyra)
@@ -22,6 +23,7 @@ prompts/                Prompt patterns used for base, rows, and repairs
 references/             Historical or visual references
 runs/                   Accepted production runs with QA artifacts
 packaged/               Codex-compatible pet package outputs
+reports/                Change reports generated from completed work
 ```
 
 ## Versioning
