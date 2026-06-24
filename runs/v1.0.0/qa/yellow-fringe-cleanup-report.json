@@ -1,0 +1,349 @@
+{
+  "ok": true,
+  "total_removed_pixels": 35059,
+  "frames_touched": 57,
+  "frames": [
+    {
+      "state": "failed",
+      "frame": "00",
+      "removed_pixels": 694,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\00.png"
+    },
+    {
+      "state": "failed",
+      "frame": "01",
+      "removed_pixels": 651,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\01.png"
+    },
+    {
+      "state": "failed",
+      "frame": "02",
+      "removed_pixels": 607,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\02.png"
+    },
+    {
+      "state": "failed",
+      "frame": "03",
+      "removed_pixels": 622,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\03.png"
+    },
+    {
+      "state": "failed",
+      "frame": "04",
+      "removed_pixels": 684,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\04.png"
+    },
+    {
+      "state": "failed",
+      "frame": "05",
+      "removed_pixels": 587,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\05.png"
+    },
+    {
+      "state": "failed",
+      "frame": "06",
+      "removed_pixels": 897,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\06.png"
+    },
+    {
+      "state": "failed",
+      "frame": "07",
+      "removed_pixels": 586,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\failed\\07.png"
+    },
+    {
+      "state": "idle",
+      "frame": "00",
+      "removed_pixels": 548,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\idle\\00.png"
+    },
+    {
+      "state": "idle",
+      "frame": "01",
+      "removed_pixels": 501,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\idle\\01.png"
+    },
+    {
+      "state": "idle",
+      "frame": "02",
+      "removed_pixels": 489,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\idle\\02.png"
+    },
+    {
+      "state": "idle",
+      "frame": "03",
+      "removed_pixels": 544,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\idle\\03.png"
+    },
+    {
+      "state": "idle",
+      "frame": "04",
+      "removed_pixels": 513,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\idle\\04.png"
+    },
+    {
+      "state": "idle",
+      "frame": "05",
+      "removed_pixels": 530,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\idle\\05.png"
+    },
+    {
+      "state": "jumping",
+      "frame": "00",
+      "removed_pixels": 825,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\jumping\\00.png"
+    },
+    {
+      "state": "jumping",
+      "frame": "01",
+      "removed_pixels": 733,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\jumping\\01.png"
+    },
+    {
+      "state": "jumping",
+      "frame": "02",
+      "removed_pixels": 831,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\jumping\\02.png"
+    },
+    {
+      "state": "jumping",
+      "frame": "03",
+      "removed_pixels": 623,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\jumping\\03.png"
+    },
+    {
+      "state": "jumping",
+      "frame": "04",
+      "removed_pixels": 835,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\jumping\\04.png"
+    },
+    {
+      "state": "review",
+      "frame": "00",
+      "removed_pixels": 365,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\review\\00.png"
+    },
+    {
+      "state": "review",
+      "frame": "01",
+      "removed_pixels": 420,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\review\\01.png"
+    },
+    {
+      "state": "review",
+      "frame": "02",
+      "removed_pixels": 379,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\review\\02.png"
+    },
+    {
+      "state": "review",
+      "frame": "03",
+      "removed_pixels": 362,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\review\\03.png"
+    },
+    {
+      "state": "review",
+      "frame": "04",
+      "removed_pixels": 395,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\review\\04.png"
+    },
+    {
+      "state": "review",
+      "frame": "05",
+      "removed_pixels": 450,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\review\\05.png"
+    },
+    {
+      "state": "running",
+      "frame": "00",
+      "removed_pixels": 536,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running\\00.png"
+    },
+    {
+      "state": "running",
+      "frame": "01",
+      "removed_pixels": 457,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running\\01.png"
+    },
+    {
+      "state": "running",
+      "frame": "02",
+      "removed_pixels": 466,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running\\02.png"
+    },
+    {
+      "state": "running",
+      "frame": "03",
+      "removed_pixels": 492,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running\\03.png"
+    },
+    {
+      "state": "running",
+      "frame": "04",
+      "removed_pixels": 426,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running\\04.png"
+    },
+    {
+      "state": "running",
+      "frame": "05",
+      "removed_pixels": 411,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running\\05.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "00",
+      "removed_pixels": 753,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\00.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "01",
+      "removed_pixels": 803,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\01.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "02",
+      "removed_pixels": 756,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\02.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "03",
+      "removed_pixels": 720,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\03.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "04",
+      "removed_pixels": 834,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\04.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "05",
+      "removed_pixels": 753,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\05.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "06",
+      "removed_pixels": 741,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\06.png"
+    },
+    {
+      "state": "running-left",
+      "frame": "07",
+      "removed_pixels": 751,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-left\\07.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "00",
+      "removed_pixels": 1029,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\00.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "01",
+      "removed_pixels": 902,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\01.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "02",
+      "removed_pixels": 949,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\02.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "03",
+      "removed_pixels": 1029,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\03.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "04",
+      "removed_pixels": 1067,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\04.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "05",
+      "removed_pixels": 871,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\05.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "06",
+      "removed_pixels": 999,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\06.png"
+    },
+    {
+      "state": "running-right",
+      "frame": "07",
+      "removed_pixels": 1013,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\running-right\\07.png"
+    },
+    {
+      "state": "waiting",
+      "frame": "00",
+      "removed_pixels": 327,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waiting\\00.png"
+    },
+    {
+      "state": "waiting",
+      "frame": "01",
+      "removed_pixels": 344,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waiting\\01.png"
+    },
+    {
+      "state": "waiting",
+      "frame": "02",
+      "removed_pixels": 376,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waiting\\02.png"
+    },
+    {
+      "state": "waiting",
+      "frame": "03",
+      "removed_pixels": 373,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waiting\\03.png"
+    },
+    {
+      "state": "waiting",
+      "frame": "04",
+      "removed_pixels": 371,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waiting\\04.png"
+    },
+    {
+      "state": "waiting",
+      "frame": "05",
+      "removed_pixels": 289,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waiting\\05.png"
+    },
+    {
+      "state": "waving",
+      "frame": "00",
+      "removed_pixels": 412,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waving\\00.png"
+    },
+    {
+      "state": "waving",
+      "frame": "01",
+      "removed_pixels": 406,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waving\\01.png"
+    },
+    {
+      "state": "waving",
+      "frame": "02",
+      "removed_pixels": 343,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waving\\02.png"
+    },
+    {
+      "state": "waving",
+      "frame": "03",
+      "removed_pixels": 389,
+      "path": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\work\\neon-yuna-lucy-run-v10\\frames\\waving\\03.png"
+    }
+  ]
+}

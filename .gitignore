@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local throwaway work areas. Keep accepted runs and packaged assets tracked.
+scratch/
+tmp/
+*.tmp
+

@@ -1,0 +1,16 @@
+{
+  "candidate_pixels": 35059,
+  "by_row": [
+    3125,
+    7859,
+    6111,
+    1550,
+    3847,
+    5328,
+    2080,
+    2788,
+    2371
+  ],
+  "black_preview": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\outputs\\neon-yuna-lucy-v10-black-preview-before.png",
+  "overlay": "C:\\Users\\god94\\Documents\\Codex\\2026-06-24\\new-chat\\outputs\\neon-yuna-lucy-v10-yellow-fringe-candidates.png"
+}

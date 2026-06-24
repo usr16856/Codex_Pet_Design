@@ -1,0 +1,10 @@
+*.md text eol=lf
+*.json text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+*.gif binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary

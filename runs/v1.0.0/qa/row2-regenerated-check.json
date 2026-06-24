@@ -1,0 +1,178 @@
+[
+  {
+    "frame": 0,
+    "bbox": [
+      39,
+      5,
+      152,
+      202
+    ],
+    "margins": {
+      "left": 39,
+      "right": 39,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  },
+  {
+    "frame": 1,
+    "bbox": [
+      36,
+      5,
+      154,
+      202
+    ],
+    "margins": {
+      "left": 36,
+      "right": 37,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  },
+  {
+    "frame": 2,
+    "bbox": [
+      41,
+      5,
+      149,
+      202
+    ],
+    "margins": {
+      "left": 41,
+      "right": 42,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  },
+  {
+    "frame": 3,
+    "bbox": [
+      42,
+      5,
+      148,
+      202
+    ],
+    "margins": {
+      "left": 42,
+      "right": 43,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  },
+  {
+    "frame": 4,
+    "bbox": [
+      38,
+      5,
+      153,
+      202
+    ],
+    "margins": {
+      "left": 38,
+      "right": 38,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  },
+  {
+    "frame": 5,
+    "bbox": [
+      44,
+      5,
+      147,
+      202
+    ],
+    "margins": {
+      "left": 44,
+      "right": 44,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  },
+  {
+    "frame": 6,
+    "bbox": [
+      45,
+      5,
+      145,
+      202
+    ],
+    "margins": {
+      "left": 45,
+      "right": 46,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  },
+  {
+    "frame": 7,
+    "bbox": [
+      40,
+      5,
+      150,
+      202
+    ],
+    "margins": {
+      "left": 40,
+      "right": 41,
+      "top": 5,
+      "bottom": 5
+    },
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "secondary_ge20": []
+  }
+]
