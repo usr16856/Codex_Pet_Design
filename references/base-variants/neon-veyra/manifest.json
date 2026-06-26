@@ -1,0 +1,270 @@
+﻿{
+    "character":  "Neon Veyra",
+    "purpose":  "Current componentized reference library for preserving Neon Veyra identity, hair, accessories, and outfit parts separately from transient run previews.",
+    "updated_at":  "2026-06-27",
+    "source_folder":  "C:\\Users\\god94\\Desktop\\Neon Veyra References",
+    "visual_index":  "base-variants-contact.png",
+    "references":  [
+                       {
+                           "id":  "black_purple_tactical_utility_belt",
+                           "file":  "black_purple_tactical_utility_belt.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\black_purple_tactical_utility_belt.png",
+                           "version":  "v1.0.1",
+                           "description":  "Black/purple tactical utility belt reference.",
+                           "use_for":  [
+                                           "belt accessory reference",
+                                           "waist accessory grounding"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "A1B5FC9D558629CC47F01C0744955E27AE5CE0BE68BC1816E96726D0A1B6639C"
+                       },
+                       {
+                           "id":  "black_purple_techwear_jogger_pants",
+                           "file":  "black_purple_techwear_jogger_pants.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\black_purple_techwear_jogger_pants.png",
+                           "version":  "v1.0.1",
+                           "description":  "Black/purple techwear jogger pants reference.",
+                           "use_for":  [
+                                           "pants silhouette reference",
+                                           "lower-body outfit grounding"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "16C838FE6BB7411F75BB963ED667669B364F48210E232576E4139A465082F3DC"
+                       },
+                       {
+                           "id":  "black_purple_techwear_sleeveless_crop_top",
+                           "file":  "black_purple_techwear_sleeveless_crop_top.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\black_purple_techwear_sleeveless_crop_top.png",
+                           "version":  "v1.0.1",
+                           "description":  "Black/purple sleeveless crop top reference.",
+                           "use_for":  [
+                                           "inner top reference",
+                                           "no-jacket outfit grounding"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "89DFFDF02EBFCA7EBA92A02C117B73396B0EE7739E3583B44E08F3167CBF7CF6"
+                       },
+                       {
+                           "id":  "equip_accessory_over_ear_headphones_black_red",
+                           "file":  "equip_accessory_over_ear_headphones_black_red.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_accessory_over_ear_headphones_black_red.png",
+                           "version":  "v1.0.1",
+                           "description":  "Black/red over-ear headphones accessory reference.",
+                           "use_for":  [
+                                           "headphones accessory preservation",
+                                           "future headphone compositing"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "E2DA263A4FCCD741876FE048F4C218534A7FDCC511816C3E251211177B472C2D"
+                       },
+                       {
+                           "id":  "equip_facewear_techwear_face_mask_black_purple",
+                           "file":  "equip_facewear_techwear_face_mask_black_purple.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_facewear_techwear_face_mask_black_purple.png",
+                           "version":  "v1.0.1",
+                           "description":  "Black/purple techwear face mask reference.",
+                           "use_for":  [
+                                           "face mask preservation",
+                                           "facewear reference"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "8D0893D61367B163D232CD6D2D805B3DEFE40E57BD6156ADE60D731ED0C72CED"
+                       },
+                       {
+                           "id":  "equip_footwear_techwear_high_top_sneakers_black_purple",
+                           "file":  "equip_footwear_techwear_high_top_sneakers_black_purple.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_footwear_techwear_high_top_sneakers_black_purple.png",
+                           "version":  "v1.0.1",
+                           "description":  "Black/purple high-top techwear sneakers reference.",
+                           "use_for":  [
+                                           "footwear silhouette reference",
+                                           "shoe color and material grounding"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "55AD56A0E4E19FD0CB4D71D298B6C0E43E953B586746D838F7BDECBFC557A78B"
+                       },
+                       {
+                           "id":  "equip_hair_lavender_high_ponytail",
+                           "file":  "equip_hair_lavender_high_ponytail.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_hair_lavender_high_ponytail.png",
+                           "version":  "v1.0.1",
+                           "description":  "Lavender high ponytail hair reference.",
+                           "use_for":  [
+                                           "high ponytail silhouette reference",
+                                           "hair color and volume lock"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "8A4E10391EB3E734C2306CACF97846C22DCD7BDE4EFAB2E98F9A6C7C500C967E"
+                       },
+                       {
+                           "id":  "equip_hair_lavender_high_ponytail_purple_gradient_tips",
+                           "file":  "equip_hair_lavender_high_ponytail_purple_gradient_tips.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_hair_lavender_high_ponytail_purple_gradient_tips.png",
+                           "version":  "v1.0.1",
+                           "description":  "Lavender high ponytail hair reference with purple gradient tips.",
+                           "use_for":  [
+                                           "purple gradient hair-tip grounding",
+                                           "alternate high ponytail hair reference",
+                                           "hair color and volume lock"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "preserve purple gradient tip treatment when this reference is selected",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "4AD30C7209DBB36DA91C134FCA4C268F244820944BB26C8C4B64BEF4DCC82A70"
+                       },
+                       {
+                           "id":  "equip_hair_lavender_layered_bob_long_bangs",
+                           "file":  "equip_hair_lavender_layered_bob_long_bangs.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_hair_lavender_layered_bob_long_bangs.png",
+                           "version":  "v1.0.1",
+                           "description":  "Lavender layered bob and long bangs hair reference.",
+                           "use_for":  [
+                                           "front bangs and layered hair reference",
+                                           "alternate hair-layer detail grounding"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "18248392CDD7790749F084B1C9BA73E6395F82529F28E99FCEBDAD977B37FD7D"
+                       },
+                       {
+                           "id":  "equip_handwear_techwear_fingerless_gloves_black_teal_purple",
+                           "file":  "equip_handwear_techwear_fingerless_gloves_black_teal_purple.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_handwear_techwear_fingerless_gloves_black_teal_purple.png",
+                           "version":  "v1.0.1",
+                           "description":  "Black/teal/purple fingerless gloves reference.",
+                           "use_for":  [
+                                           "glove reference",
+                                           "handwear and accent color grounding"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "D5523764A7355AEF443C1C1A86582AD655959017C31CF5E0CA7934A9E089544C"
+                       },
+                       {
+                           "id":  "equip_outer_techwear_cropped_hooded_jacket_lavender",
+                           "file":  "equip_outer_techwear_cropped_hooded_jacket_lavender.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\equip_outer_techwear_cropped_hooded_jacket_lavender.png",
+                           "version":  "v1.0.1",
+                           "description":  "Lavender cropped hooded techwear jacket reference.",
+                           "use_for":  [
+                                           "cropped hooded jacket preservation",
+                                           "outerwear reference"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "2251A930E69D8CF8CCE1255E26CBB4E0AA42FBE5482BE876094245FA976C2121"
+                       },
+                       {
+                           "id":  "neon_veyra",
+                           "file":  "neon_veyra.png",
+                           "status":  "user-provided-reference",
+                           "source":  "C:\\Users\\god94\\Desktop\\Neon Veyra References\\neon_veyra.png",
+                           "version":  "v1.0.1",
+                           "description":  "Full Neon Veyra character reference for the current componentized reference set.",
+                           "use_for":  [
+                                           "full character identity reference",
+                                           "row generation identity grounding",
+                                           "future Neon Veyra variants"
+                                       ],
+                           "locks":  [
+                                         "preserve filename exactly as provided",
+                                         "do not treat removed v1.0.1-* files as current references"
+                                     ],
+                           "width":  1254,
+                           "height":  1254,
+                           "mode":  "RGB",
+                           "format":  "PNG",
+                           "sha256":  "431C215FCECE545E4E1E7D038E9B8802D5B8DE4FC5B9496E5C60C5AB9FD7266F"
+                       }
+                   ],
+    "notes":  [
+                  "Replaced the older v1.0.1-* base variant images with the user-provided componentized reference set on 2026-06-26.",
+                  "Keep source filenames unchanged; the filenames are part of the reference contract for future work.",
+                  "Use neon_veyra.png as the full-character identity reference and the equip_/black_purple_ files as component grounding references.",
+                  "Removed the older v1.0.1 base-variant PNGs from the current reference library."
+              ]
+}
