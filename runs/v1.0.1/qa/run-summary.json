@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "run_dir": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1",
+  "spritesheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1\\final\\spritesheet.webp",
+  "validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1\\final\\validation.json",
+  "contact_sheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1\\qa\\contact-sheet.png",
+  "contact_sheet_black_background": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1\\qa\\contact-sheet-black-background.png",
+  "focused_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1\\qa\\focused-repair-audit.png",
+  "review": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1\\qa\\review.json",
+  "package": "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra",
+  "package_spritesheet": "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra\\spritesheet.webp",
+  "package_pet_json": "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra\\pet.json",
+  "package_validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.1\\final\\packaged-validation.json",
+  "package_sha256": "805991F91F4F95EA6931C2F58493F8DF8FF033944428172921E8769EB0B724B7",
+  "package_note": "packaged/neon-veyra was updated after explicit user approval; packaged spritesheet hash matches runs/v1.0.1/final/spritesheet.webp.",
+  "latest_review_fixes": [
+    "Row0 idle preserves the dropped-jacket exposed-shoulder structure while keeping the v1.0.1 head, headphones, hair, and palette.",
+    "Row0 frame 03 eye/eyelid clarity remained accepted after final repair.",
+    "Row5 failed edge yellow/green fringe remains cleaned.",
+    "Row6 waiting hair-edge yellow/green fringe remains cleaned.",
+    "Row7 running frame 00 erroneous elbow flame remains removed while preserving the face-side hand and valid hand-attached flame."
+  ],
+  "deterministic_validation": {
+    "atlas_size": "1536x1872",
+    "format": "WEBP",
+    "mode": "RGBA",
+    "transparent_rgb_residue_pixels": 0,
+    "review_ok": true,
+    "review_errors": [],
+    "review_warnings": [
+      "running-right used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+      "running-left used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+      "waving used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+      "jumping used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+      "review used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+    ],
+    "validation_ok": true,
+    "validation_errors": [],
+    "validation_warnings": []
+  },
+  "visual_qa": {
+    "worker": "019efd37-e5e5-7830-bc08-59bb461bec0b",
+    "result": "pass",
+    "note": "Row0 now matches the v1.0.0 dropped-jacket exposed-shoulder structure while preserving v1.0.1 hair/headphones; row5/row6/row7 regressions were not observed.",
+    "repair_rows": "none",
+    "remaining_issues": "none"
+  },
+  "user_validation": {
+    "result": "pass",
+    "approved_at": "2026-06-25",
+    "note": "User confirmed validation passed after reviewing the final v1.0.1 preview."
+  },
+  "packaging": {
+    "result": "complete",
+    "packaged_at": "2026-06-25",
+    "user_approved": true,
+    "files": [
+      "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra\\pet.json",
+      "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra\\spritesheet.webp"
+    ],
+    "validation_ok": true
+  }
+}
