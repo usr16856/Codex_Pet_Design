@@ -8,11 +8,14 @@ Source-controlled design home for Codex pet characters.
 
 - Character bible: [character/neon-veyra.md](character/neon-veyra.md)
 - Version log: [character/versions.md](character/versions.md)
+- Base variants: [references/base-variants/neon-veyra](references/base-variants/neon-veyra)
 - Production workflow: [workflow/pet-production.md](workflow/pet-production.md)
+- Row QA checklist: [workflow/row-qa-checklist.md](workflow/row-qa-checklist.md)
+- Local vision toolchain: [workflow/vision-toolchain.md](workflow/vision-toolchain.md)
 - Change report workflow: [workflow/change-report.md](workflow/change-report.md)
 - New pet prompt template: [prompts/neon-veyra-new-pet-template.md](prompts/neon-veyra-new-pet-template.md)
-- Current accepted run: [runs/v1.0.0](runs/v1.0.0)
-- Installable package draft: [packaged/neon-veyra](packaged/neon-veyra)
+- Current accepted run: [runs/v1.0.1](runs/v1.0.1)
+- Installable package: [packaged/neon-veyra](packaged/neon-veyra)
 
 ## Repo Structure
 
@@ -34,4 +37,4 @@ Use semantic versioning for character releases:
 - `MINOR`: visible variant while preserving identity, such as no mask or outfit changes.
 - `MAJOR`: identity-level change, such as primary silhouette, core palette, or role change.
 
-The current accepted design is `v1.0.0`.
+The current accepted design is `v1.0.1`.

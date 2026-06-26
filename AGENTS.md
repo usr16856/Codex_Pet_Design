@@ -21,6 +21,7 @@ When the user asks to create a change report, generate a report, summarize compl
 ## Design Workflow Notes
 
 - For pet production or repair work, follow `workflow/pet-production.md`.
+- When using local external vision tools for pet repair or QA, follow `workflow/vision-toolchain.md`.
 - Keep character identity decisions grounded in the relevant character bible under `character/`.
 - Keep prompts under `prompts/`, accepted run artifacts under `runs/`, and installable package outputs under `packaged/`.
 - For QA-sensitive visual changes, record the deterministic checks, preview review, and any user approval that actually occurred.
