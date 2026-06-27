@@ -1,0 +1,199 @@
+{
+  "pet_id": "neon-veyra",
+  "display_name": "Neon Veyra",
+  "description": "Neon Veyra v1.0.2 Codex pet with nine user-provided state bases expanded into true multi-pose animation rows.",
+  "created_at": "2026-06-26T22:08:15.141089+00:00",
+  "atlas": {
+    "columns": 8,
+    "rows": 9,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 1872
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "row": 0,
+      "frames": 6,
+      "purpose": "calm resting, breathing, and blinking loop"
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "frames": 8,
+      "purpose": "rightward drag movement loop"
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "frames": 8,
+      "purpose": "leftward drag movement loop"
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "frames": 4,
+      "purpose": "greeting or attention gesture"
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "frames": 5,
+      "purpose": "hover or playful jump"
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "frames": 8,
+      "purpose": "blocked, failed, or cancelled reaction"
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "frames": 6,
+      "purpose": "waiting for approval, help, or user input"
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "frames": 6,
+      "purpose": "active task work or processing"
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "frames": 6,
+      "purpose": "ready or completed output review"
+    }
+  ],
+  "references": [
+    {
+      "state": "idle",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\idle.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\idle.png",
+      "sha256": "54759bf233803ef934756b4bb49d28a4e757bcbe97127412244323df13508021"
+    },
+    {
+      "state": "running-right",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\running-right.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\running-right.png",
+      "sha256": "6f8551241347e9642e832e2613abce10af94294a4563bfc196174da2762209c1"
+    },
+    {
+      "state": "running-left",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\running-left.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\running-left.png",
+      "sha256": "9f934c2e13fe443ce5740392546506e03b0a522fdeacd9ab6cfecf96f8d3de34"
+    },
+    {
+      "state": "waving",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\waving.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\waving.png",
+      "sha256": "dab5dd2aea2712a6f257463ccb9d3c18e7976b203777d1dda5452ed5296a85dd"
+    },
+    {
+      "state": "jumping",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\jumping.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\jumping.png",
+      "sha256": "0c0f48670fa5f9c753db912671707f1a323912e47d140c7a9df2448e21c9b42b"
+    },
+    {
+      "state": "failed",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\failed.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\failed.png",
+      "sha256": "db8b10001d81ecdc799fb1bcb18f527609817853b92bd0eab6d9ed98c4d4c924"
+    },
+    {
+      "state": "waiting",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\waiting.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\waiting.png",
+      "sha256": "18a5d6e1e651c4ecefb63f7d710ac1912b69ea4c52dbab5f9762f7d41e4a0a24"
+    },
+    {
+      "state": "running",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\running.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\running.png",
+      "sha256": "a78e226ea033742adb3ccaa66d69cf7588584ecd772274f358f3fe458521f3d1"
+    },
+    {
+      "state": "review",
+      "source_path": "C:\\Users\\god94\\Desktop\\v1.0.2\\review.png",
+      "copied_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\state-bases\\original\\review.png",
+      "sha256": "8c4f8dcbea3ac9e2e6a258f74070297bfe812169a28c9c7c3fcedff28bd315d2"
+    }
+  ],
+  "generated_row_strips": [
+    {
+      "state": "idle",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_0dac17ed7b8674ad016a3eedddd658819180321e3bc7ac2d93.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\idle.png",
+      "sha256": "bc59299d14928fbd818b551db2ab31da682efef70ea14e5a18524a9e665bbf16"
+    },
+    {
+      "state": "running-right",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_0fa4540ac9a8afd3016a3eee4c3b9481919b39f230d2a28a3b.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\running-right.png",
+      "sha256": "3c5455e583aab5c0807695ea2db16a7aafc600d1c5ec208dcd29cd0db85de8f8"
+    },
+    {
+      "state": "running-left",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_0b6409f5f9d5f737016a3eeebf163081919719855286c69571.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\running-left.png",
+      "sha256": "c729723e5ebd206bd29b3e6c600ea31208e060eae89ce33b41f5907c2150ca53"
+    },
+    {
+      "state": "waving",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_0a5ddc69ad82f5e5016a3eefc9e3c08191912b17a6906bfad7.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\waving.png",
+      "sha256": "258347a0e0a319c578b211a5263a6ba12d02c1e495fc0c19c36528da4da5efd1"
+    },
+    {
+      "state": "jumping",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_0b4e11504d6e6dd2016a3eef50a3608191a2ae5b4c2ce49930.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\jumping.png",
+      "sha256": "263ff9d341dc60bc530579fb18b5ae529a90c78245898573418e1e0e1ca642c2"
+    },
+    {
+      "state": "failed",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_08e5094ad3439b50016a3ef0ac30bc8191bdc8fc44fa1bad9b.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\failed.png",
+      "sha256": "3a1e7a42bd8a68680fadac1590342362f1ffc70ce39379bfc1adc9fd19dda773"
+    },
+    {
+      "state": "waiting",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_064bd8ba34c12a85016a3ef1402f9881918c24fb7920330587.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\waiting.png",
+      "sha256": "c7726ea02c4af944b56249f1c6c06b5957c4158a014d4228284c3e66d2fd976e"
+    },
+    {
+      "state": "running",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_01faa2e6a0c623e6016a3ef1edaabc81918b412bbf23925cc6.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\running.png",
+      "sha256": "ad3ee64805dae8a3ba8c74f70501cb1ebaa59d3d1e8395d46a221811b4df0521"
+    },
+    {
+      "state": "review",
+      "selected_source": "C:\\Users\\god94\\.codex\\generated_images\\019f05c5-0f36-7be2-b11c-010db7e80245\\ig_017060f81f2865c2016a3ef2b2adac8191bdc2a537aab066c8.png",
+      "decoded_path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\decoded\\review.png",
+      "sha256": "12933f832887834468b7649884b377fa1733a3b8367cd58e712aedccfdf753e8"
+    }
+  ],
+  "chroma_key": {
+    "hex": "#FF00FF",
+    "rgb": [
+      255,
+      0,
+      255
+    ],
+    "name": "generated-row-strip-magenta",
+    "selection": "prompted flat chroma background"
+  },
+  "production_notes": [
+    "First deterministic prototype that shifted one base per row was rejected and removed.",
+    "Final v1.0.2 uses image generation to redraw each row as separate pose frames grounded in the corresponding user-provided state base.",
+    "The user-requested QA gates include under-eye markings, abdomen markings, hairstyle consistency against idle, and row-to-row height consistency."
+  ],
+  "style_preset": "anime-chibi-digital-painting",
+  "style_notes": "Match the user-provided v1.0.2 Neon Veyra bases: lilac hair, black mask, black/red headphones, violet techwear jacket, black crop top and pants, belts, gloves, chunky shoes, painterly anime line art."
+}

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "created_at": "2026-06-26T22:08:15.141089+00:00",
+  "checked_artifacts": {
+    "contact_sheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\contact-sheet.png",
+    "black_background_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\contact-sheet-black-background.png",
+    "markings_hair_focus_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\markings-hair-focus-audit.png",
+    "row_strip_review_board": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\row-strip-review-board.png",
+    "previews": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\previews"
+  },
+  "user_requested_checks": {
+    "under_eye_markings": "pass - visible/retained at pet scale where the face angle exposes the area; no row drops the facial cyber-mark identity.",
+    "abdomen_markings": "pass - retained where abdomen is visible; some dynamic poses partially occlude the abdomen with arms/jacket/perspective but do not redesign the torso.",
+    "hairstyle_vs_idle": "pass - dynamic rows show motion-swept hair, but keep the same short lilac hair mass, side bangs, headphones, and face silhouette rather than switching hairstyle.",
+    "row_to_row_height": "pass - final frame bbox medians match idle after atlas normalization; black-background audit shows no row reads as a different character height."
+  },
+  "row_height_audit_ok": true,
+  "row_height_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\row-height-audit.json",
+  "notes": [
+    "Waving row was regenerated after the user rejected the first 4-frame attempt.",
+    "Failed row was regenerated once to remove floating shock symbols and loose debris.",
+    "Running row represents active processing/work, not directional sprinting."
+  ]
+}

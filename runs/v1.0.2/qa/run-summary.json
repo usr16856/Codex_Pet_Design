@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "created_at": "2026-06-26T22:12:12.209619+00:00",
+  "run_dir": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2",
+  "source_dir": "C:\\Users\\god94\\Desktop\\v1.0.2",
+  "spritesheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\final\\spritesheet.webp",
+  "spritesheet_sha256": "b4977871b0cc9334b2488950e3a4c10e2bf041870532f3cddd5eb736a1fb944c",
+  "validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\final\\validation.json",
+  "packaged_validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\final\\packaged-validation.json",
+  "contact_sheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\contact-sheet.png",
+  "black_contact_sheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\contact-sheet-black-background.png",
+  "markings_hair_focus_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\markings-hair-focus-audit.png",
+  "row_height_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\row-height-audit.json",
+  "visual_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\visual-audit.json",
+  "review": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\review.json",
+  "preview_dir": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.2\\qa\\previews",
+  "package": "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra",
+  "local_pet_install": "C:\\Users\\god94\\.codex\\pets\\neon-veyra",
+  "package_spritesheet_sha256": "b4977871b0cc9334b2488950e3a4c10e2bf041870532f3cddd5eb736a1fb944c",
+  "notes": [
+    "Final rows are generated multi-pose strips grounded in the nine user-provided v1.0.2 state bases.",
+    "The first deterministic one-image-shift prototype was rejected by the user and removed.",
+    "Waving was regenerated after user feedback; failed was regenerated to remove detached shock symbols.",
+    "QA includes user-requested checks for under-eye markings, abdomen markings, hairstyle consistency against idle, and row-to-row height consistency."
+  ]
+}
