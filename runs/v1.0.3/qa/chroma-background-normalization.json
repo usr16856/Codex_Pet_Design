@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "key": "#FFFF00",
+  "rows": [
+    {
+      "state": "idle",
+      "size": [
+        2172,
+        724
+      ],
+      "frame_count": 6,
+      "yellowish_pixels": 971720,
+      "edge_connected_background_pixels": 970858,
+      "exact_key_pixels_before": 3,
+      "exact_key_pixels_after": 970858,
+      "coverage_ratio": 0.617387
+    },
+    {
+      "state": "running-right",
+      "size": [
+        2172,
+        724
+      ],
+      "frame_count": 8,
+      "yellowish_pixels": 1166392,
+      "edge_connected_background_pixels": 1165742,
+      "exact_key_pixels_before": 101,
+      "exact_key_pixels_after": 1165742,
+      "coverage_ratio": 0.741317
+    },
+    {
+      "state": "running-left",
+      "size": [
+        2172,
+        724
+      ],
+      "frame_count": 8,
+      "yellowish_pixels": 1195415,
+      "edge_connected_background_pixels": 1194433,
+      "exact_key_pixels_before": 1,
+      "exact_key_pixels_after": 1194433,
+      "coverage_ratio": 0.759562
+    },
+    {
+      "state": "waving",
+      "size": [
+        1966,
+        800
+      ],
+      "frame_count": 4,
+      "yellowish_pixels": 1111149,
+      "edge_connected_background_pixels": 1110044,
+      "exact_key_pixels_before": 0,
+      "exact_key_pixels_after": 1110044,
+      "coverage_ratio": 0.705776
+    },
+    {
+      "state": "jumping",
+      "size": [
+        1942,
+        809
+      ],
+      "frame_count": 5,
+      "yellowish_pixels": 1204908,
+      "edge_connected_background_pixels": 1204269,
+      "exact_key_pixels_before": 3,
+      "exact_key_pixels_after": 1204269,
+      "coverage_ratio": 0.766524
+    },
+    {
+      "state": "failed",
+      "size": [
+        1925,
+        817
+      ],
+      "frame_count": 8,
+      "yellowish_pixels": 1001926,
+      "edge_connected_background_pixels": 999919,
+      "exact_key_pixels_before": 0,
+      "exact_key_pixels_after": 999919,
+      "coverage_ratio": 0.635788
+    },
+    {
+      "state": "waiting",
+      "size": [
+        2016,
+        780
+      ],
+      "frame_count": 6,
+      "yellowish_pixels": 983923,
+      "edge_connected_background_pixels": 982876,
+      "exact_key_pixels_before": 0,
+      "exact_key_pixels_after": 982876,
+      "coverage_ratio": 0.625048
+    },
+    {
+      "state": "running",
+      "size": [
+        1983,
+        793
+      ],
+      "frame_count": 6,
+      "yellowish_pixels": 1002178,
+      "edge_connected_background_pixels": 1001195,
+      "exact_key_pixels_before": 0,
+      "exact_key_pixels_after": 1001195,
+      "coverage_ratio": 0.636682
+    },
+    {
+      "state": "review",
+      "size": [
+        1983,
+        793
+      ],
+      "frame_count": 6,
+      "yellowish_pixels": 994067,
+      "edge_connected_background_pixels": 993132,
+      "exact_key_pixels_before": 0,
+      "exact_key_pixels_after": 993132,
+      "coverage_ratio": 0.631555
+    }
+  ]
+}

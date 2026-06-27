@@ -1,0 +1,28 @@
+{
+  "pet_id": "neon-veyra",
+  "display_name": "Neon Veyra",
+  "description": "Neon Veyra v1.0.3 regenerated from original state bases with clean #FFFF00 decoded rows and tight mint-white outline.",
+  "version": "v1.0.3",
+  "chroma_key": {
+    "hex": "#FFFF00",
+    "rgb": [
+      255,
+      255,
+      0
+    ]
+  },
+  "source_bases": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\state-bases\\original",
+  "pose_source_rule": "Use only runs/v1.0.2/state-bases/original copied into runs/v1.0.3/state-bases/original; v1.0.2 decoded is retained only as failed background history, not pose reference.",
+  "frame_counts": {
+    "idle": 6,
+    "running-right": 8,
+    "running-left": 8,
+    "waving": 4,
+    "jumping": 5,
+    "failed": 8,
+    "waiting": 6,
+    "running": 6,
+    "review": 6
+  },
+  "outline_lock": "Thin attached Neon Yuna-style pale mint-white/green outline, approximately 2-4px visual width, no glow or detached frame."
+}

@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "notes": [
+    "Decoded strips regenerated from v1.0.2 state-bases/original; v1.0.2 decoded was not used as pose source.",
+    "Background normalized only for selected v1.0.3 decoded strips; raw generated strips preserved in decoded-raw.",
+    "Failed row revised after user feedback to clearly show broken headphones shocking Neon Veyra.",
+    "Running and waiting rows preserve close purple/blue/pink-violet projection interfaces as foreground details.",
+    "Review row uses pose-only review semantics; projection interface intentionally omitted because the v2 plan only locks running/waiting UI."
+  ],
+  "manual_check_targets": {
+    "identity_lock": "pass_on_contact_sheet_and_focus_audit",
+    "under_eye_markings": "pass_on_focus_audit",
+    "abdomen_markings": "pass_on_focus_audit_where_torso_visible",
+    "hair_against_idle": "pass_on_contact_sheet_and_focus_audit",
+    "row_height_consistency": "see row-height-audit.json",
+    "black_background_fringe": "see contact-sheet-black-background.png",
+    "projection_interfaces": "pass_on_contact_sheet_waiting_running",
+    "failed_electrocution_semantics": "pass_on_contact_sheet_failed"
+  },
+  "artifacts": {
+    "decoded_strip_review_board": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\decoded-strip-review-board.png",
+    "contact_sheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\contact-sheet.png",
+    "black_background_contact_sheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\contact-sheet-black-background.png",
+    "markings_hair_focus_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\markings-hair-focus-audit.png",
+    "row_height_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\row-height-audit.json"
+  }
+}

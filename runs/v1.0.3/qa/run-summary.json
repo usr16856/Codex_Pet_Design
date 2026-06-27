@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "completed_at_utc": "2026-06-27T07:22:34Z",
+  "run_dir": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3",
+  "version": "v1.0.3",
+  "pet_id": "neon-veyra",
+  "frame_counts": {
+    "idle": 6,
+    "running-right": 8,
+    "running-left": 8,
+    "waving": 4,
+    "jumping": 5,
+    "failed": 8,
+    "waiting": 6,
+    "running": 6,
+    "review": 6
+  },
+  "chroma_key": "#FFFF00",
+  "source_bases": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\state-bases\\original",
+  "normalized_decoded": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\decoded",
+  "frames_root_removed_after_validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\frames",
+  "final_spritesheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\final\\spritesheet.webp",
+  "final_spritesheet_sha256": "724ddb93548790cb1ca4c1ae340f80e89253a3ad236ac404e90db6f33cc86bc2",
+  "packaged_repo": "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra",
+  "packaged_spritesheet": "E:\\Github\\Codex_Pet_Design\\packaged\\neon-veyra\\spritesheet.webp",
+  "packaged_spritesheet_sha256": "724ddb93548790cb1ca4c1ae340f80e89253a3ad236ac404e90db6f33cc86bc2",
+  "local_pet_dir": "C:\\Users\\god94\\.codex\\pets\\neon-veyra",
+  "validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\final\\validation.json",
+  "packaged_validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\final\\packaged-validation.json",
+  "local_pet_validation": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\final\\local-pet-validation.json",
+  "inspect_review": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\review.json",
+  "contact_sheet": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\contact-sheet.png",
+  "black_background_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\contact-sheet-black-background.png",
+  "markings_hair_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\markings-hair-focus-audit.png",
+  "row_height_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\row-height-audit.json",
+  "gif_preview_audit": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\gif-preview-audit.json",
+  "previews_dir": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews",
+  "notes": [
+    "Failed row regenerated after user feedback to read as broken headphones shocking/electrocuting the character.",
+    "Waiting and running preserve close foreground projection interface details in purple/blue-violet/pink-violet with no readable text.",
+    "Black-background audit shows no visible yellow fringe or background residue.",
+    "Inspect frames and atlas validation completed with no errors and no warnings for the selected final auto extraction."
+  ],
+  "frames_removed_after_validation": true,
+  "removed_intermediates": [
+    "runs/v1.0.3/frames",
+    "runs/v1.0.3/final/spritesheet.png"
+  ]
+}

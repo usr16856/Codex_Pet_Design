@@ -1,0 +1,332 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "idle",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\idle.gif",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 7562,
+      "min_mean_abs_luma_diff": 0.049169,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.049169,
+          "changed_pixels_gt8": 7562
+        },
+        {
+          "mean_abs_luma_diff": 0.054963,
+          "changed_pixels_gt8": 8083
+        },
+        {
+          "mean_abs_luma_diff": 0.058225,
+          "changed_pixels_gt8": 8692
+        },
+        {
+          "mean_abs_luma_diff": 0.079857,
+          "changed_pixels_gt8": 9386
+        },
+        {
+          "mean_abs_luma_diff": 0.082801,
+          "changed_pixels_gt8": 9465
+        },
+        {
+          "mean_abs_luma_diff": 0.079952,
+          "changed_pixels_gt8": 9223
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\running-right.gif",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 13874,
+      "min_mean_abs_luma_diff": 0.114662,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.141168,
+          "changed_pixels_gt8": 16495
+        },
+        {
+          "mean_abs_luma_diff": 0.151908,
+          "changed_pixels_gt8": 16157
+        },
+        {
+          "mean_abs_luma_diff": 0.153456,
+          "changed_pixels_gt8": 16564
+        },
+        {
+          "mean_abs_luma_diff": 0.152163,
+          "changed_pixels_gt8": 16671
+        },
+        {
+          "mean_abs_luma_diff": 0.122063,
+          "changed_pixels_gt8": 15218
+        },
+        {
+          "mean_abs_luma_diff": 0.114662,
+          "changed_pixels_gt8": 13874
+        },
+        {
+          "mean_abs_luma_diff": 0.151778,
+          "changed_pixels_gt8": 15867
+        },
+        {
+          "mean_abs_luma_diff": 0.158734,
+          "changed_pixels_gt8": 17495
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\running-left.gif",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 12400,
+      "min_mean_abs_luma_diff": 0.097414,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.148396,
+          "changed_pixels_gt8": 16344
+        },
+        {
+          "mean_abs_luma_diff": 0.171469,
+          "changed_pixels_gt8": 16983
+        },
+        {
+          "mean_abs_luma_diff": 0.11862,
+          "changed_pixels_gt8": 14085
+        },
+        {
+          "mean_abs_luma_diff": 0.124774,
+          "changed_pixels_gt8": 15379
+        },
+        {
+          "mean_abs_luma_diff": 0.097414,
+          "changed_pixels_gt8": 12400
+        },
+        {
+          "mean_abs_luma_diff": 0.114965,
+          "changed_pixels_gt8": 14323
+        },
+        {
+          "mean_abs_luma_diff": 0.15687,
+          "changed_pixels_gt8": 17604
+        },
+        {
+          "mean_abs_luma_diff": 0.160995,
+          "changed_pixels_gt8": 16980
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\waving.gif",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 9040,
+      "min_mean_abs_luma_diff": 0.063825,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.094451,
+          "changed_pixels_gt8": 10730
+        },
+        {
+          "mean_abs_luma_diff": 0.101964,
+          "changed_pixels_gt8": 11159
+        },
+        {
+          "mean_abs_luma_diff": 0.106247,
+          "changed_pixels_gt8": 11141
+        },
+        {
+          "mean_abs_luma_diff": 0.063825,
+          "changed_pixels_gt8": 9040
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\jumping.gif",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 17670,
+      "min_mean_abs_luma_diff": 0.167724,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.190028,
+          "changed_pixels_gt8": 18048
+        },
+        {
+          "mean_abs_luma_diff": 0.17623,
+          "changed_pixels_gt8": 17670
+        },
+        {
+          "mean_abs_luma_diff": 0.191459,
+          "changed_pixels_gt8": 20853
+        },
+        {
+          "mean_abs_luma_diff": 0.210731,
+          "changed_pixels_gt8": 22944
+        },
+        {
+          "mean_abs_luma_diff": 0.167724,
+          "changed_pixels_gt8": 17983
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\failed.gif",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 9228,
+      "min_mean_abs_luma_diff": 0.073729,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.074179,
+          "changed_pixels_gt8": 9228
+        },
+        {
+          "mean_abs_luma_diff": 0.094894,
+          "changed_pixels_gt8": 10278
+        },
+        {
+          "mean_abs_luma_diff": 0.09293,
+          "changed_pixels_gt8": 10119
+        },
+        {
+          "mean_abs_luma_diff": 0.091773,
+          "changed_pixels_gt8": 10105
+        },
+        {
+          "mean_abs_luma_diff": 0.108063,
+          "changed_pixels_gt8": 10995
+        },
+        {
+          "mean_abs_luma_diff": 0.095432,
+          "changed_pixels_gt8": 10921
+        },
+        {
+          "mean_abs_luma_diff": 0.073729,
+          "changed_pixels_gt8": 9433
+        },
+        {
+          "mean_abs_luma_diff": 0.092011,
+          "changed_pixels_gt8": 10393
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\waiting.gif",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 6774,
+      "min_mean_abs_luma_diff": 0.034359,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.079258,
+          "changed_pixels_gt8": 9708
+        },
+        {
+          "mean_abs_luma_diff": 0.055462,
+          "changed_pixels_gt8": 7964
+        },
+        {
+          "mean_abs_luma_diff": 0.094784,
+          "changed_pixels_gt8": 10361
+        },
+        {
+          "mean_abs_luma_diff": 0.108297,
+          "changed_pixels_gt8": 11062
+        },
+        {
+          "mean_abs_luma_diff": 0.090844,
+          "changed_pixels_gt8": 10519
+        },
+        {
+          "mean_abs_luma_diff": 0.034359,
+          "changed_pixels_gt8": 6774
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\running.gif",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 9850,
+      "min_mean_abs_luma_diff": 0.074981,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.099858,
+          "changed_pixels_gt8": 10898
+        },
+        {
+          "mean_abs_luma_diff": 0.095499,
+          "changed_pixels_gt8": 10987
+        },
+        {
+          "mean_abs_luma_diff": 0.074981,
+          "changed_pixels_gt8": 9850
+        },
+        {
+          "mean_abs_luma_diff": 0.103101,
+          "changed_pixels_gt8": 11391
+        },
+        {
+          "mean_abs_luma_diff": 0.119786,
+          "changed_pixels_gt8": 12309
+        },
+        {
+          "mean_abs_luma_diff": 0.087651,
+          "changed_pixels_gt8": 10354
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "path": "E:\\Github\\Codex_Pet_Design\\runs\\v1.0.3\\qa\\previews\\review.gif",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "frame_count_ok": true,
+      "min_changed_pixels_gt8": 7478,
+      "min_mean_abs_luma_diff": 0.049682,
+      "consecutive_diffs": [
+        {
+          "mean_abs_luma_diff": 0.101141,
+          "changed_pixels_gt8": 9993
+        },
+        {
+          "mean_abs_luma_diff": 0.11959,
+          "changed_pixels_gt8": 11426
+        },
+        {
+          "mean_abs_luma_diff": 0.090908,
+          "changed_pixels_gt8": 9538
+        },
+        {
+          "mean_abs_luma_diff": 0.049682,
+          "changed_pixels_gt8": 7478
+        },
+        {
+          "mean_abs_luma_diff": 0.113212,
+          "changed_pixels_gt8": 10659
+        },
+        {
+          "mean_abs_luma_diff": 0.106321,
+          "changed_pixels_gt8": 10207
+        }
+      ]
+    }
+  ]
+}
